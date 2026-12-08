@@ -1,0 +1,29 @@
+PRACTICAL 6
+========================================================================
+Course      : Fundamentals of Computer Science (26CSE0107)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : CSE Core (1st Sem, 2026)
+Submitted To: Dr. Sunil Gupta, Associate Professor, Chitkara University, Punjab
+
+Title:
+  Linux Memory Management Commands: free, vmstat; Memory Allocation System Calls (malloc, sbrk)
+
+Aim / Objective:
+  To analyze Linux virtual memory architecture, system-wide memory telemetry (free, vmstat), user-space heap allocation (malloc), low-level kernel system calls (brk/sbrk, mmap), and demand paging (VIRT vs RSS).
+
+Learning Outcomes:
+  1. Interpret system-wide memory metrics (total, used, free, shared, buff/cache, available, swap) using free and vmstat.
+  2. Differentiate Virtual Memory Size (VIRT), Resident Set Size (RSS), and Shared Memory (SHR).
+  3. Trace heap program break expansion and contraction using sbrk().
+  4. Observe how glibc malloc() uses brk/heap for small allocations (< 128 KB) and mmap() for large allocations (>= 128 KB).
+  5. Inspect process address space maps using /proc/[pid]/maps and pmap.
+
+Tools / Commands / System Calls Used:
+  free -h, vmstat 1 3, sbrk(), malloc(), mallopt(M_MMAP_THRESHOLD), free(), memset(), /proc/[pid]/maps, pmap, gcc
+
+Files in This Folder:
+  Practical_6.pdf, Practical_6.sh, aim.txt, sbrk_demo.c, malloc_threshold_demo.c, rss_virt_demo.c
+
+Result / Summary:
+  Baseline memory telemetry was recorded with free and vmstat; sbrk_demo confirmed +128 KB (131072 bytes) heap expansion and restoration; malloc thresholds (heap vs mmap) and demand paging were demonstrated.

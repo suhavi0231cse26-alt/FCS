@@ -1,0 +1,28 @@
+PRACTICAL 10
+========================================================================
+Course      : Fundamentals of Computer Science (26CSE0107)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : CSE Core (1st Sem, 2026)
+Submitted To: Dr. Sunil Gupta, Associate Professor, Chitkara University, Punjab
+
+Title:
+  Cloud Computing Service Models: IaaS, PaaS and SaaS
+
+Aim / Objective:
+  To understand the fundamental concepts and differences between cloud computing service models—Infrastructure as a Service (IaaS), Platform as a Service (PaaS), and Software as a Service (SaaS)—and perform a cloud-based practical activity.
+
+Learning Outcomes:
+  1. Differentiate IaaS (Google Compute Engine / EC2), PaaS (Google App Engine / Azure App Service), and SaaS (Google Docs / Gmail).
+  2. Provision and access an Ubuntu Linux VM on Google Compute Engine via SSH (demonstrating IaaS).
+  3. Execute basic Linux file and directory commands inside the cloud VM.
+  4. Understand application deployment without managing servers (PaaS) and direct online software usage (SaaS).
+
+Tools / Commands / System Calls Used:
+  Google Cloud Console (Compute Engine VM Instances, SSH), Google App Engine, Google Docs, Linux CLI (pwd, ls, mkdir, cd, echo, cat)
+
+Files in This Folder:
+  Practical_10.pdf, Practical_10.sh, aim.txt
+
+Result / Summary:
+  The IaaS, PaaS, and SaaS cloud service models were studied and compared; IaaS was demonstrated via a GCE Ubuntu VM (cloud-lab), while PaaS and SaaS workflows were demonstrated via Google App Engine and Google Docs.

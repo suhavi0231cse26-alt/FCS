@@ -1,0 +1,28 @@
+PRACTICAL 13
+========================================================================
+Course      : Fundamentals of Computer Science (26CSE0107)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : CSE Core (1st Sem, 2026)
+Submitted To: Dr. Sunil Gupta, Associate Professor, Chitkara University, Punjab
+
+Title:
+  System Performance Monitoring Using top, htop, vmstat, iostat and free (CPU, Memory, Disk and Processes)
+
+Aim / Objective:
+  To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity, and running processes using Linux system monitoring commands (top, htop, vmstat, iostat, and free).
+
+Learning Outcomes:
+  1. Monitor real-time CPU, memory, and per-process resource usage with top and interactive htop.
+  2. Track process queues, memory, swap, I/O, interrupts, and CPU percentages with vmstat.
+  3. Analyze CPU and block-device read/write throughput with iostat (from sysstat).
+  4. Inspect physical RAM, buffers/cache, available memory, and swap usage with free -h.
+
+Tools / Commands / System Calls Used:
+  top, htop (sudo apt install htop), vmstat, iostat (sudo apt install sysstat), free -h, ps aux --sort=-%cpu
+
+Files in This Folder:
+  Practical_13.pdf, Practical_13.sh, aim.txt
+
+Result / Summary:
+  Linux system performance was analyzed across CPU, RAM/swap, disk I/O, and active processes using free -h, top, vmstat, iostat, ps, and htop.

@@ -1,0 +1,30 @@
+PRACTICAL 8
+========================================================================
+Course      : Fundamentals of Computer Science (26CSE0107)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : CSE Core (1st Sem, 2026)
+Submitted To: Dr. Sunil Gupta, Associate Professor, Chitkara University, Punjab
+
+Title:
+  Basic Linux Command-Line Operations: File Management, Directory Navigation, File Viewing and Command Help
+
+Aim / Objective:
+  To execute foundational Linux Command-Line Interface (CLI) operations covering filesystem navigation, directory and file creation, copying/moving/renaming, file content inspection (cat, less, head, tail), and built-in help systems.
+
+Learning Outcomes:
+  1. Navigate directories with pwd, cd, and ls (-l, -la, -R).
+  2. Create directory hierarchies and empty files using mkdir -p and touch.
+  3. Copy, move, and rename files using cp and mv.
+  4. Inspect full, paginated, top, and bottom file lines using cat, less, head, and tail.
+  5. Consult built-in documentation with whatis, --help, and man (-k).
+  6. Safely remove files and directories with rm (-i, -r) and rmdir.
+
+Tools / Commands / System Calls Used:
+  pwd, ls (-l, -la, -R), cd, mkdir -p, touch, echo, cp, mv, cat -n, less, head -n, tail -n, whatis, --help, man -k, rmdir, rm -r -i
+
+Files in This Folder:
+  Practical_8.pdf, Practical_8.sh, aim.txt
+
+Result / Summary:
+  Workspace ~/cli_lab with notes/ and data/ subdirectories was built, files were manipulated and inspected with cat/head/tail/less, help utilities were queried, and cleanup was performed.

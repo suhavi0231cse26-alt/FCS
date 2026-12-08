@@ -1,0 +1,29 @@
+PRACTICAL 4
+========================================================================
+Course      : Fundamentals of Computer Science (26CSE0107)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : CSE Core (1st Sem, 2026)
+Submitted To: Dr. Sunil Gupta, Associate Professor, Chitkara University, Punjab
+
+Title:
+  Basic and User Status Commands: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options
+
+Aim / Objective:
+  To practice Linux system administration, user session auditing, privilege escalation, system health telemetry, built-in documentation retrieval, and terminal control commands.
+
+Learning Outcomes:
+  1. Verify active user contexts, UID/GIDs, logged-in users, and terminal devices with whoami, id, who, and tty.
+  2. Elevate and switch user privileges securely using su and sudo (-u, -i, -l, -v, -k).
+  3. Inspect kernel specs, uptime, memory, hostname, date/time, and calendars using uname, uptime, free, hostname, date, and cal.
+  4. Retrieve command manuals, Bash built-in help, and command history using man, help, and history.
+  5. Manage terminal displays and execute controlled restarts using clear and reboot (documented safely).
+
+Tools / Commands / System Calls Used:
+  whoami, id (-u, -g, -G, -n), who (-H, -b, -a), tty (-s), su, sudo (-l), uname (-a, -s, -r, -m), uptime (-p, -s), free (-h, -m, -g), hostname (-i, -I, -f), date (-u, format), cal (-3, -y, -j), man (-k, -f), help (-d, -m), history, clear, reboot
+
+Files in This Folder:
+  Practical_4.pdf, Practical_4.sh, aim.txt
+
+Result / Summary:
+  User identity, kernel architecture, uptime, RAM/swap utilization, calendar, manual pages, and shell built-in documentation were inspected successfully.

@@ -1,0 +1,28 @@
+PRACTICAL 9
+========================================================================
+Course      : Fundamentals of Computer Science (26CSE0107)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : CSE Core (1st Sem, 2026)
+Submitted To: Dr. Sunil Gupta, Associate Professor, Chitkara University, Punjab
+
+Title:
+  GitHub Repository: Creating and Synchronizing Local and Remote Repositories Using Git Commands
+
+Aim / Objective:
+  To create a remote repository on GitHub, link a local Git repository to the remote origin, and synchronize changes across distributed environments using git push, git clone, git fetch, and git pull.
+
+Learning Outcomes:
+  1. Create an empty repository on GitHub via the web interface and obtain its HTTPS/SSH URL.
+  2. Initialize a local Git repository, rename branch to main (git branch -M main), and attach a remote (git remote add origin).
+  3. Verify remote endpoints with git remote -v and push commits with upstream tracking (git push -u origin main).
+  4. Replicate a remote repository using git clone and sync updates via git fetch and git pull.
+
+Tools / Commands / System Calls Used:
+  GitHub Web UI, Personal Access Token (PAT) / SSH Key, git init, git add, git commit, git branch -M main, git remote add origin, git remote -v, git push -u origin main, git clone, git fetch, git pull origin main
+
+Files in This Folder:
+  Practical_9.pdf, Practical_9.sh, aim.txt
+
+Result / Summary:
+  A local repository github-sync-demo was initialized, committed, and configured with remote origin; synchronization workflow (push, clone, commit from secondary copy, and pull) was verified.

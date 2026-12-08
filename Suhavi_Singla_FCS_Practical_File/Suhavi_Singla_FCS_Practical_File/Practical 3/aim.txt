@@ -1,0 +1,28 @@
+PRACTICAL 3
+========================================================================
+Course      : Fundamentals of Computer Science (26CSE0107)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : CSE Core (1st Sem, 2026)
+Submitted To: Dr. Sunil Gupta, Associate Professor, Chitkara University, Punjab
+
+Title:
+  Directory-Oriented Commands: cd, pwd, mkdir, rmdir and their options
+
+Aim / Objective:
+  To navigate and manage the Linux filesystem hierarchy using directory-specific utilities (cd, pwd, mkdir, rmdir), including nested directory creation, permissions, symbolic link resolution, and safe empty-directory removal.
+
+Learning Outcomes:
+  1. Identify the current working directory in both logical (pwd -L) and physical (pwd -P) modes.
+  2. Navigate the filesystem using cd shortcuts (~, .., -, /) and physical path mode (cd -P).
+  3. Create nested directory hierarchies with explicit permissions using mkdir (-p, -m, -v).
+  4. Safely delete empty single and nested directories using rmdir (-p, -v, --ignore-fail-on-non-empty).
+
+Tools / Commands / System Calls Used:
+  pwd (-L, -P), cd (~, .., -, /, -P), mkdir (-p, -m, -v), rmdir (-p, -v, --ignore-fail-on-non-empty), ln -s, ls -R
+
+Files in This Folder:
+  Practical_3.pdf, Practical_3.sh, aim.txt
+
+Result / Summary:
+  Nested directories with mode 755 were created, symbolic links were inspected with pwd -L vs pwd -P, and empty nested directory trees were safely cleaned up with rmdir -pv.

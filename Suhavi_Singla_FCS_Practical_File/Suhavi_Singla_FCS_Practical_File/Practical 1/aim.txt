@@ -1,0 +1,31 @@
+PRACTICAL 1
+========================================================================
+Course      : Fundamentals of Computer Science (26CSE0107)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : CSE Core (1st Sem, 2026)
+Submitted To: Dr. Sunil Gupta, Associate Professor, Chitkara University, Punjab
+
+Title:
+  Installation & Customisation of Linux, Introduction to GCC Compiler, Time Stamping, and Automating Execution using Makefile
+
+Aim / Objective:
+  a) To install, configure, and customize a Linux distribution (Ubuntu) on an Oracle VM VirtualBox virtual machine.
+  b) To understand the GNU Compiler Collection (GCC) toolchain and compile/execute C programs from the command line.
+  c) To manipulate file timestamps using touch/stat and automate multi-file C builds using a Makefile.
+
+Learning Outcomes:
+  1. Prepare and configure an Ubuntu Linux VM in Oracle VirtualBox (RAM, CPU, VDI virtual disk, optical ISO, Guest Additions).
+  2. Explain GCC's modular architecture (Frontend, Middle-end, Backend) and four compilation stages (Preprocessing, Compilation, Assembly, Linking).
+  3. Use key GCC flags (-E, -S, -c, -o, -Wall) to compile and run C programs.
+  4. Inspect and modify access/modification timestamps with touch (-a, -m, -t) and stat.
+  5. Automate compilation and cleanup of a multi-file C project (main.c, add.c, sub.c, mul.c, calc.h) using make and Makefile.
+
+Tools / Commands / System Calls Used:
+  Oracle VM VirtualBox, Ubuntu 22.04/24.04 LTS, lsb_release, uname, hostname, whoami, date, sudo apt update, sudo apt install build-essential, gcc, touch, stat, make, Makefile
+
+Files in This Folder:
+  Practical_1.pdf, Practical_1.sh, aim.txt, hello.c, calc.h, main.c, add.c, sub.c, mul.c, Makefile
+
+Result / Summary:
+  Ubuntu Linux environment was verified, GCC toolchain was tested on hello.c, file timestamps were modified and inspected with touch/stat, and the multi-file calculator project was built and cleaned automatically using make.

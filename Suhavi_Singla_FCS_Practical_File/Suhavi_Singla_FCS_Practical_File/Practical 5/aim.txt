@@ -1,0 +1,29 @@
+PRACTICAL 5
+========================================================================
+Course      : Fundamentals of Computer Science (26CSE0107)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : CSE Core (1st Sem, 2026)
+Submitted To: Dr. Sunil Gupta, Associate Professor, Chitkara University, Punjab
+
+Title:
+  Process Creation and Management Using System Calls: fork(), exec(), wait(); Parent-Child Relationships and Process Lifecycle in Linux
+
+Aim / Objective:
+  To write C programs demonstrating POSIX process creation, memory image replacement, and parent-child synchronization in Linux using fork(), exec() (execlp), and wait() system calls.
+
+Learning Outcomes:
+  1. Create child processes with fork() and branch execution based on PID return values (<0, ==0, >0).
+  2. Inspect process IDs (PID) and parent process IDs (PPID) using getpid() and getppid().
+  3. Replace a child process memory image with another executable using execlp().
+  4. Synchronize parent and child processes using wait(&status), WIFEXITED(), and WEXITSTATUS() to prevent resource leaks.
+  5. Analyze Linux process lifecycle states and hierarchy using ps and pstree.
+
+Tools / Commands / System Calls Used:
+  gcc -Wall, fork(), getpid(), getppid(), execlp(), wait(), WIFEXITED(), WEXITSTATUS(), ps, pstree
+
+Files in This Folder:
+  Practical_5.pdf, Practical_5.sh, aim.txt, fork_demo.c, exec_demo.c, wait_demo.c
+
+Result / Summary:
+  All three process management C programs compiled cleanly and demonstrated child creation (fork), binary replacement (execlp running ls -l), and parent synchronization with exit code 42 retrieval (wait).
